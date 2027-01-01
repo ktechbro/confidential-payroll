@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PATH="$PWD/.runtime/bin:$PATH"
+export XDG_CACHE_HOME="$PWD/cache/xdg"
+exec npm run "$@"
